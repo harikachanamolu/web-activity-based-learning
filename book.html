@@ -1,0 +1,249 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #243b55;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #141e30;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Search */
+        .search {
+            text-align: center;
+            padding: 25px;
+        }
+
+        .search input {
+            width: 50%;
+            padding: 12px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .search button {
+            padding: 12px 20px;
+            background-color: #243b55;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* Heading */
+        h2 {
+            text-align: center;
+            margin: 20px;
+            color: #243b55;
+        }
+
+        /* Book Container */
+        .book-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        /* Book Card */
+        .book {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px
+                        rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .book:hover {
+            transform: translateY(-8px);
+        }
+
+        .book img {
+            width: 160px;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .book h3 {
+            margin: 12px;
+            color: #243b55;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        .book button {
+            background-color: #ff9800;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .book button:hover {
+            background-color: #e68900;
+        }
+
+        /* Categories */
+        .categories {
+            background-color: #dce6f1;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .categories span {
+            display: inline-block;
+            background-color: #243b55;
+            color: white;
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #141e30;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Online Book Store</h1>
+        <p>Your Favourite Books at One Place</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#books">Books</a>
+        <a href="#categories">Categories</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="search">
+        <input type="text" placeholder="Search your favourite book...">
+        <button onclick="alert('Search feature coming soon!')">
+            Search
+        </button>
+    </div>
+
+    <h2 id="books">📖 Available Books</h2>
+
+    <div class="book-container">
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/The%20Alchemist-M.jpg"
+                 alt="The Alchemist Book">
+            <h3>The Alchemist</h3>
+            <p>Author: Paulo Coelho</p>
+            <p class="price">₹250</p>
+            <button onclick="alert('The Alchemist selected!')">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/Harry%20Potter%20and%20the%20Philosopher%27s%20Stone-M.jpg"
+                 alt="Harry Potter Book">
+            <h3>Harry Potter</h3>
+            <p>Author: J.K. Rowling</p>
+            <p class="price">₹350</p>
+            <button onclick="alert('Harry Potter selected!')">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/Rich%20Dad%20Poor%20Dad-M.jpg"
+                 alt="Rich Dad Poor Dad Book">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Author: Robert Kiyosaki</p>
+            <p class="price">₹300</p>
+            <button onclick="alert('Rich Dad Poor Dad selected!')">
+                Buy Now
+            </button>
+        </div>
+
+        <div class="book">
+            <img src="https://covers.openlibrary.org/b/title/Atomic%20Habits-M.jpg"
+                 alt="Atomic Habits Book">
+            <h3>Atomic Habits</h3>
+            <p>Author: James Clear</p>
+            <p class="price">₹400</p>
+            <button onclick="alert('Atomic Habits selected!')">
+                Buy Now
+            </button>
+        </div>
+
+    </div>
+
+    <h2 id="categories">Book Categories</h2>
+
+    <div class="categories">
+        <span>Programming</span>
+        <span>Science</span>
+        <span>Story Books</span>
+        <span>Technology</span>
+        <span>Motivation</span>
+    </div>
+
+    <footer id="contact">
+        <h3>Online Book Store</h3>
+        <p>Email: bookstore@gmail.com</p>
+        <p>© 2026 Online Book Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
